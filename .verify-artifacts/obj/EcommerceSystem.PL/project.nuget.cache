@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "+ao7sywR5Gw=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\moha0\\Desktop\\FullStackDotNetData\\ASP.NETcore\\lab12\\EcommerceSystem.PL\\EcommerceSystem.PL\\EcommerceSystem.PL.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.AspNetCore.OpenApi' from remote source 'https://api.nuget.org/v3-flatcontainer/microsoft.aspnetcore.openapi/index.json'.\r\n  A socket operation was attempted to an unreachable network. (api.nuget.org:443)\r\n  A socket operation was attempted to an unreachable network.",
+      "projectPath": "C:\\Users\\moha0\\Desktop\\FullStackDotNetData\\ASP.NETcore\\lab12\\EcommerceSystem.PL\\EcommerceSystem.PL\\EcommerceSystem.PL.csproj",
+      "filePath": "C:\\Users\\moha0\\Desktop\\FullStackDotNetData\\ASP.NETcore\\lab12\\EcommerceSystem.PL\\EcommerceSystem.PL\\EcommerceSystem.PL.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

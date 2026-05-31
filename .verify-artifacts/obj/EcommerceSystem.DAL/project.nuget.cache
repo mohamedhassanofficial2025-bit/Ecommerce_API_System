@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "r7VPQ/48I1k=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\moha0\\Desktop\\FullStackDotNetData\\ASP.NETcore\\lab12\\EcommerceSystem.DAL\\EcommerceSystem.DAL.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.EntityFrameworkCore.SqlServer' from remote source 'https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.sqlserver/index.json'.\r\n  A socket operation was attempted to an unreachable network. (api.nuget.org:443)\r\n  A socket operation was attempted to an unreachable network.",
+      "projectPath": "C:\\Users\\moha0\\Desktop\\FullStackDotNetData\\ASP.NETcore\\lab12\\EcommerceSystem.DAL\\EcommerceSystem.DAL.csproj",
+      "filePath": "C:\\Users\\moha0\\Desktop\\FullStackDotNetData\\ASP.NETcore\\lab12\\EcommerceSystem.DAL\\EcommerceSystem.DAL.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

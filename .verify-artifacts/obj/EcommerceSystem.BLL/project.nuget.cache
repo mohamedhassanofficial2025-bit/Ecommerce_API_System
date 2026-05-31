@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "dUFLX+nT2ns=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\moha0\\Desktop\\FullStackDotNetData\\ASP.NETcore\\lab12\\EcommerceSystem.BLL\\EcommerceSystem.BLL.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'FluentValidation.DependencyInjectionExtensions' from remote source 'https://api.nuget.org/v3-flatcontainer/fluentvalidation.dependencyinjectionextensions/index.json'.\r\n  A socket operation was attempted to an unreachable network. (api.nuget.org:443)\r\n  A socket operation was attempted to an unreachable network.",
+      "projectPath": "C:\\Users\\moha0\\Desktop\\FullStackDotNetData\\ASP.NETcore\\lab12\\EcommerceSystem.BLL\\EcommerceSystem.BLL.csproj",
+      "filePath": "C:\\Users\\moha0\\Desktop\\FullStackDotNetData\\ASP.NETcore\\lab12\\EcommerceSystem.BLL\\EcommerceSystem.BLL.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
